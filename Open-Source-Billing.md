@@ -1,6 +1,3 @@
-Open Source Billing
-===================
-
 A beautiful and super simple software to create and send invoices and receive payments online.
 
 Features
