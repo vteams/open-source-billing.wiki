@@ -34,11 +34,9 @@ How to enter a payment
 
 1. Click on Payments on the site’s main menu and then click on the button `New Payment`. Or go to Dashboard on the site’s main menu and click button `New Payment` button.
 2. This will open up a dialog with a list of unpaid or partially paid invoices. Select one or more invoices to enter payments for and then click `Enter Payment` button. This will open up the enter payment form for the selected invoices.
-![Select invoices for payment ](wiki/images/payment-popup.png)
-
 3. Enter the payment received from the client. It can be a full payment or a partial payment. Check the `Pay Full` check box in case of full payment or unchecked it and enter the partial payment amount.
-![Enter payments](wiki/images/enter-paymnet.png)
-
 4. Then select the method of payment and date of payment received. Check the `Send payment notification` check box to send notification email to the client that the payment has been received.
 Click the button `Save` to enter the new payments.
- 
+
+![Select invoices for payment ](wiki/images/payment-popup.png) 
+![Enter payments](wiki/images/enter-payment.png)
