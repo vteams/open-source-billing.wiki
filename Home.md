@@ -1,4 +1,4 @@
-A beautiful and super simple software to create and send invoices and receive payments online.
+Open Source Billing a beautiful and super simple software to create and send invoices and receive payments online.
 
 Features
 --------
