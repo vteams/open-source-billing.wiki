@@ -25,6 +25,6 @@ This will open up the new invoice form
 6. Add notes if any at the end. These notes will be visible to the client on the invoice.
 7. Click the `SEND INVOICE` button to send this new invoice to the client. This will send an email to client with the live URL of invoice. Alternatively, you may click `SAVE AS DRAFT` button to save invoice as a draft and send at a later time.
 
-![New Invoice](images/new-invoice.png)
+![New Invoice](wiki/images/new-invoice.png)
 
 *Note: You may add new Clients, Payment Terms, Items, and Taxes by clicking the `ADD NEW` button at the bottom of corresponding drop down lists* 
