@@ -22,7 +22,7 @@ This will open up the new invoice form
 3. Select a term of payment for this new invoice from the drop down list. Selected term is also used to determine the due date of the invoice payment. You provide some different due date too.
 4. Select an item from the Items drop down list add in this new invoice and enter its description, per unit cost, quantity and taxes. Add as many line items as you want.
 5. Give any discount as $ amount or % of the invoice subtotal.
-6. Add notes if any at the end. These notes will be visible to the client on the invoice.
+6. Add ant `Notes` at the bottom. They will be visible to the client on the invoice.
 7. Click the `Send Invoice` button to send this new invoice to the client. This will send an email to client with the live URL of invoice. Alternatively, you may click `Send Invoice` button to save invoice as a draft and send at a later time.
 
 ![New Invoice](wiki/images/new-invoice.png)
