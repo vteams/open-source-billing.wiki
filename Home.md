@@ -3,7 +3,7 @@ Open Source Billing a beautiful and super simple software to create and send inv
 Features
 --------
 
-* A nice looking Dashboard with graph and your key metrics
+* A nice looking Dashboard with graph, key metrics, current and past invoices and a list of recent activities
 * Create and send invoices to your clients
 * Enter payments against sent invoices
 * Partial payments tracking
