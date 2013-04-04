@@ -27,7 +27,7 @@ This will open up the new invoice form
 
 ![New Invoice](wiki/images/new-invoice.png)
 
-*Note: You may add new Clients, Payment Terms, Items, and Taxes by clicking the `ADD NEW` button at the bottom of corresponding drop down lists*
+***Note:** You may add new Client, Payment Term, Item, and Tax by clicking the `ADD NEW` button at the bottom of corresponding drop down list. See the screen shot below:*
 
 ![Create new records on the fly](wiki/images/inline-forms.png)
 
@@ -46,7 +46,7 @@ Click the button `Save` to enter the new payments.
 Screen Shots
 ============
 
-Following are a couple of screen shots of the software to give a feel how Open Source Billing looks like.
+Following are a couple of screen shots of the software to give you a feel how Open Source Billing looks like.
 
 Dashboard
 ---------
