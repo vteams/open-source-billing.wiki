@@ -29,6 +29,8 @@ This will open up the new invoice form
 
 *Note: You may add new Clients, Payment Terms, Items, and Taxes by clicking the `ADD NEW` button at the bottom of corresponding drop down lists*
 
+![Create new records on the fly](wiki/images/inline-forms.png)
+
 How to enter a payment
 ----------------------
 
@@ -40,3 +42,49 @@ Click the button `Save` to enter the new payments.
 
 ![Select invoices for payment ](wiki/images/payment-popup.png) 
 ![Enter payments](wiki/images/enter-payment.png)
+
+Screen Shots
+============
+
+Following are a couple of screen shots of the software to give a feel how Open Source Billing looks like.
+
+Dashboard
+---------
+
+![Open Source Billing Dashboard](wiki/images/dashboard.png)
+
+Invoices Listing
+----------------
+
+![Invoices Listing](wiki/images/invoices-listing.png)
+
+Payments Listing
+----------------
+
+![Payments Listing](wiki/images/payments-listing.png)
+
+Clients Listing
+----------------
+
+![Clients Listing](wiki/images/clients-listing.png)
+
+Items Listing
+----------------
+
+![Items Listing](wiki/images/items-listing.png)
+
+Report: Payments Collected
+--------------------------
+
+![Report: Payments Collected](wiki/images/payments-collected.png)
+
+Report: Revenue By Client
+-------------------------
+
+![Report: Revenue By Client](wiki/images/revenue-by-client.png)
+
+Report: Aged Accounts Receivable
+--------------------------------
+
+![Report: Aged Accounts Receivable](wiki/images/aged-accounts-receivable.png)
+
