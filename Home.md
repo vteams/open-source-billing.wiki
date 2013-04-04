@@ -15,19 +15,19 @@ Features
 How to create new invoice
 -------------------------
 
-1. Click on Invoices on the site’s main menu and then click `+ NEW INVOICE` button.
-Or go to the Dashboard on the site’s main menu and click `NEW INVOICE` button.
+1. Click on Invoices on the site’s main menu and then click `New Invoice` button.
+Or go to the Dashboard on the site’s main menu and click `New Invoice` button.
 This will open up the new invoice form
 2. Select a client to send this new invoice to from the drop down.
 3. Select a term of payment for this new invoice from the drop down list. Selected term is also used to determine the due date of the invoice payment. You provide some different due date too.
 4. Select an item from the Items drop down list add in this new invoice and enter its description, per unit cost, quantity and taxes. Add as many line items as you want.
 5. Give any discount as $ amount or % of the invoice subtotal.
 6. Add notes if any at the end. These notes will be visible to the client on the invoice.
-7. Click the `SEND INVOICE` button to send this new invoice to the client. This will send an email to client with the live URL of invoice. Alternatively, you may click `SAVE AS DRAFT` button to save invoice as a draft and send at a later time.
+7. Click the `Send Invoice` button to send this new invoice to the client. This will send an email to client with the live URL of invoice. Alternatively, you may click `Send Invoice` button to save invoice as a draft and send at a later time.
 
 ![New Invoice](wiki/images/new-invoice.png)
 
-***Note:** You may add new Client, Payment Term, Item, and Tax by clicking the `ADD NEW` button at the bottom of corresponding drop down list. See the screen shot below:*
+***Note:** You may add new Client, Payment Term, Item, and Tax by clicking the `Add New` button at the bottom of corresponding drop down list. See the screen shot below:*
 
 ![Create new records on the fly](wiki/images/inline-forms.png)
 
